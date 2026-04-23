@@ -1,0 +1,69 @@
+{
+  "key": "092C13698ADC5887E71578EAFB281857",
+  "cases": [
+    {
+      "no": 1,
+      "pt": "Kriptografi",
+      "iv": "B9BA28BC552720BCD27244545B81762C",
+      "ct": "uboovFUnILzSckRUW4F2LH/n/SsZB1Q28fYsG7uRkh8=",
+      "dc": "Kriptografi",
+      "ok": true,
+      "tE": 1.1575,
+      "tD": 0.0326
+    },
+    {
+      "no": 2,
+      "pt": "Halo, ini adalah pesan rahasia!",
+      "iv": "62F6DE5AB8F8BD44A8167C0482A3F02C",
+      "ct": "YvbeWrj4vUSoFnwEgqPwLNY6xrUr7w5pUPkGD2cAq6EBZOLiPSTcSFEMLfs3+DQq",
+      "dc": "Halo, ini adalah pesan rahasia!",
+      "ok": true,
+      "tE": 0.0351,
+      "tD": 0.0172
+    },
+    {
+      "no": 3,
+      "pt": "AES adalah algoritma enkripsi simetris yang digunakan secara luas di seluruh dunia.",
+      "iv": "4DC921547A2713D38739A619AD010A21",
+      "ct": "TckhVHonE9OHOaYZrQEKIWT+MWI108PPxYGGK4nnl3oxerAvwoprw/b4Xgk8wB7VkHCJHp0dBAyWG4PaM5IMk2EiOUrADapngrcNlD49r8ICAYoWFuQQzWvvKOr5JD8jCW+uZ8Bd51Eu6rWtnmLq1g==",
+      "dc": "AES adalah algoritma enkripsi simetris yang digunakan secara luas di seluruh dunia.",
+      "ok": true,
+      "tE": 0.029,
+      "tD": 0.0162
+    },
+    {
+      "no": 4,
+      "pt": "P@ssw0rd 2024 data=12345",
+      "iv": "48A9D554C67FE0A5B9455B9632EA19BB",
+      "ct": "SKnVVMZ/4KW5RVuWMuoZuz6RiMN2SeVPdQeKyGbwqyxz4W6oBWVkpkLjt+sjhmLl",
+      "dc": "P@ssw0rd 2024 data=12345",
+      "ok": true,
+      "tE": 0.0114,
+      "tD": 0.0114
+    },
+    {
+      "no": 5,
+      "pt": "Nama: Aqilah | NIM: 202355202021 | Kriptografi",
+      "iv": "9AE343757248DA169F9CED61F62B5744",
+      "ct": "muNDdXJI2hafnO1h9itXRKvvCfrZpowevrvNCP2oHxYllnkt1qCHyauSW0XdCW8re4eJXCv5yPhcFp/MTDVcVQ==",
+      "dc": "Nama: Aqilah | NIM: 202355202021 | Kriptografi",
+      "ok": true,
+      "tE": 0.0206,
+      "tD": 0.0123
+    }
+  ],
+  "tc6": {
+    "pt": "pesan sama",
+    "ct1": "ciRZhyP2C8yOcxZHF1NK7VggWins6oci18bpdj6rD7Q=",
+    "iv1": "7224598723F60BCC8E73164717534AED",
+    "ct2": "UOtKWd7Tqg/FLVR/sA3ZGPA9GIuXzUnJJ5UFPNohYRU=",
+    "iv2": "50EB4A59DED3AA0FC52D547FB00DD918",
+    "dc1": "pesan sama",
+    "dc2": "pesan sama",
+    "unique": true
+  },
+  "tc7": {
+    "safe": true,
+    "error": "ValueError"
+  }
+}

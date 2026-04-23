@@ -1,0 +1,8 @@
+KEY: 6BBD8431C38DF488904B7372B8EF739B
+TC1|Kriptografi|KGrnefd83Lh0N8EWMLQQdbjdiPhWm3P0Q8ScAfLe+9U=|Kriptografi|LULUS|1.1068|0.0344|286AE779F77CDCB87437C11630B41075
+TC2|Halo, ini adalah pesan rahasia!|JO48il+peEPuCGMYqCSEP07AkrRv2NnBmb5rN04txG1qFXgpstKcS0EtNk0X8zkx|Halo, ini adalah pesan rahasia!|LULUS|0.0346|0.0175|24EE3C8A5FA97843EE086318A824843F
+TC3|Advanced Encryption Standard (AES) adalah algoritma enkripsi simetris yang digunakan secara luas di seluruh dunia untuk melindungi data sensitif.|iLEG4djc/X6ylzjGLa4uHQbzlg3LShCN5Evo7ju5/lPEV2MjH3ado/jBUEM9qeDMIRxcUHuBKs9Frk8BokkbEfrJLxFn9DaQaDNS5FWawoPhFmrvhuf5WFIcOmEXnKMRqpf9aqtWr8764v2s1A4u3sVWHvXb+iwjNq0ePB1yXjL0oEzZXOHGSzUcQtwwPW/jurVXOovdCf94pcmCMrFCcrYYaog2wh/CC7xPkQ/cQW8=|Advanced Encryption Standard (AES) adalah algoritma enkripsi simetris yang digunakan secara luas di seluruh dunia untuk melindungi data sensitif.|LULUS|0.026|0.0139|88B106E1D8DCFD7EB29738C62DAE2E1D
+TC4|P@ssw0rd!#2024 dan data=12345|lbv4KPu+3r3g17W2itgeF9do7TK5e2ulyN9Z5mlFTWV02AWtrm08JGz3ALtt7NS9|P@ssw0rd!#2024 dan data=12345|LULUS|0.0121|0.0105|95BBF828FBBEDEBDE0D7B5B68AD81E17
+TC5|Nama: Aqilah R. Kundjung | NIM: 202355202021 | Mata Kuliah: Kriptografi|0uiZxQW2zv/IHimAY01n6/sDr3ceXB+p476U7Xg2tTE8BAVawtw+HxQ9SNstdRzsgnuTg6QJUFY3Z+H1P7ioVyWCKuPG4v/AXwC4wZIfmWYVKaHLRXW7fqZjMnLM/xqV|Nama: Aqilah R. Kundjung | NIM: 202355202021 | Mata Kuliah: Kriptografi|LULUS|0.0213|0.0124|D2E899C505B6CEFFC81E2980634D67EB
+TC6|pesan sama|Tjeo5yzbGRlpqgLiWOYkwE3XjkbKYCz3VWdIt6XJWuQ=|pesan sama|LULUS-IV1:4E37A8E72CDB191969AA02E258E624C0&CT2:bUQ82ZtfQ0XvcrQdTlar4sXxDhM4m5KL0c9nb/bkeHQ=&IV2:6D443CD99B5F4345EF72B41D4E56ABE2&BEDA_CT:True
+TC7|AMAN|ValueError: Padding is incorrect.
